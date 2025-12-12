@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#3A86FF',
+              dark: '#1D5FCC',
+              light: '#A8C9FF'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-brand p-8">
+  <h1 class="text-white text-4xl">Testing Brand Color</h1>
+  <p class="text-white mt-4">If you see a blue background (#3A86FF), Tailwind config is correct.</p>
+  <div class="mt-4 p-4 bg-brand-dark text-white">Dark variant</div>
+  <div class="mt-4 p-4 bg-brand-light text-gray-800">Light variant</div>
+</body>
+</html>

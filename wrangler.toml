@@ -1,0 +1,13 @@
+name = "imagegallery"
+main = "worker/index.js"
+compatibility_date = "2024-12-11"
+
+[site]
+bucket = "./dist"
+
+# Uncomment and set your account_id after running: wrangler whoami
+# account_id = "your-account-id-here"
+
+# For production deployment
+# [env.production]
+# name = "imagegallery-production"
